@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+/.github/skills/
+/decoded/
+/road_freight_output/
+/benchmark_runs.csv
